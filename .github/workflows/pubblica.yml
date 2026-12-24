@@ -1,0 +1,34 @@
+name: Pubblica versione
+
+# Parte solo a mano, dal tasto «Run workflow» nella scheda Actions.
+# Prende i file già firmati dal ramo «da-pubblicare», ricontrolla la firma e crea la versione.
+on:
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  pubblica:
+    runs-on: ubuntu-latest
+    env:
+      GH_TOKEN: ${{ github.token }}
+      GH_REPO: ${{ github.repository }}
+      CHIAVE_PUBBLICA: HlBLJU6xfBKD5gyq0r/ld3d3lRdCrBlavPYJ0pXKaHw=
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: da-pubblicare
+      - name: Controlla versione e firma
+        run: |
+          set -euo pipefail
+          VER=$(tr -d '\r\n' < versione.txt)
+          [[ "$VER" =~ ^[0-9]+\.[0-9]+(\.[0-9]+)?$ ]]
+          SUM=$(sha256sum FFBeat.exe | cut -d' ' -f1)
+          printf 'FFBeat\n%s\n%s\n' "$VER" "$SUM" > /tmp/testo
+          base64 -d FFBeat.exe.sig > /tmp/firma
+          { printf '\x30\x2a\x30\x05\x06\x03\x2b\x65\x70\x03\x21\x00'; printf '%s' "$CHIAVE_PUBBLICA" | base64 -d; } > /tmp/chiave.der
+          openssl pkeyutl -verify -pubin -inkey /tmp/chiave.der -keyform DER -rawin -in /tmp/testo -sigfile /tmp/firma
+          echo "VER=$VER" >> "$GITHUB_ENV"
+      - name: Crea la versione con i due file
+        run: gh release create "v$VER" FFBeat.exe FFBeat.exe.sig --title "FFBeat $VER" --notes-file novita.md --target main
