@@ -1,8 +1,11 @@
 name: Pubblica versione
 
-# Parte solo a mano, dal tasto «Run workflow» nella scheda Actions.
-# Prende i file già firmati dal ramo «da-pubblicare», ricontrolla la firma e crea la versione.
+# Parte da sola quando arriva una versione nuova nel ramo «da-pubblicare»
+# (oppure a mano, da «Run workflow»). Ricontrolla la firma e crea la versione.
 on:
+  push:
+    branches: [da-pubblicare]
+    paths: ['versione.txt']
   workflow_dispatch:
 
 permissions:
