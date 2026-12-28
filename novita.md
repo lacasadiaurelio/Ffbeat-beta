@@ -1,9 +1,9 @@
+- Fine tuning: vibrazioni del freno per i pedali Simagic con motori HPR. Scegli quando partono, quanto sono forti e a che frequenza
+- Con «Prova» senti l'effetto sul pedale finché tieni premuto il tasto, ad auto ferma ai box
+- Le vibrazioni si salvano con il profilo pedaliera di ogni auto. Finché non le cambi restano quelle del programma della base
 - Il passaggio automatico al «Muretto box» avviene solo in corsia box dopo Drive, mai mentre guidi: poteva causare un blocco in pista
-- Mappa e salvataggi più leggeri in pista
 - «Delta»: confronto con il tuo miglior giro intero della sessione. Conta anche il primo giro lanciato e continua dopo un taglio
 - Nuovo «Optimal», la somma dei tuoi migliori settori: si accende dall'ingranaggio dell'HUD «Settori»
-- I migliori settori contano solo se concludi il giro, negli HUD e nel «Muretto box»
-- Cambiata «Adattiva» anche per le auto che non forniscono la coppia del motore
 
 Usi FFBeat in SimHub e arrivi da una versione prima della 0.179? Premi «Aggiorna la schermata» nell'avviso giallo e conferma in SimHub.
 
