@@ -1,9 +1,9 @@
-- HUD più leggibili: carattere nuovo, scritte regolabili con A− e A+, griglia per allinearli mentre li sposti ad auto ferma
-- Nuovo HUD «Sottosterzo»: una barra con il limite dell'anteriore e un beep quando lo superi
-- «Velocità e giri»: con «Adattiva» il punto di cambiata è calcolato sulla tua auto dopo 3 giri completi
-- «Muretto box»: settori di tutti i piloti, auto in uso e i suoi profili. Si apre da solo dopo un minuto in pista, a gamma dinamica registrata
-- Garage: l'auto in uso è sempre la prima. L'audio dell'auto ora è nel Fine tuning, dove i pedali non si accavallano più
-- Configurazione: il volante sullo schermo segue il tuo. Se compare anche quello blu, i gradi del gioco non coincidono
+- Il passaggio automatico al «Muretto box» avviene solo in corsia box dopo Drive, mai mentre guidi: poteva causare un blocco in pista
+- Mappa e salvataggi più leggeri in pista
+- «Delta»: confronto con il tuo miglior giro intero della sessione. Conta anche il primo giro lanciato e continua dopo un taglio
+- Nuovo «Optimal», la somma dei tuoi migliori settori: si accende dall'ingranaggio dell'HUD «Settori»
+- I migliori settori contano solo se concludi il giro, negli HUD e nel «Muretto box»
+- Cambiata «Adattiva» anche per le auto che non forniscono la coppia del motore
 
 Usi FFBeat in SimHub e arrivi da una versione prima della 0.179? Premi «Aggiorna la schermata» nell'avviso giallo e conferma in SimHub.
 
