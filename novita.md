@@ -1,8 +1,8 @@
-- Nuovo HUD «Hotstint»: conta i giri validi di fila (da 3 a 10, di partenza 5) e somma i tempi. Si accende dalla pagina «HUD»
-- Pedaliera e vibrazioni del freno si salvano appena rientri ai box, senza ritoccare i cursori
-- Se il carico automatico cambia il multiplier partendo dal profilo di un'altra pista, FFBeat ti propone di compensare la base
-- Lo Storico parte dal profilo appena caricato e mostra solo le modifiche fatte dopo
-- Fine tuning: vibrazioni del freno per i pedali Simagic con motori HPR, con «Prova» per sentirle sul pedale
+- Nuovo menu «SimHub», nascosto: apri le Impostazioni di FFBeat e scrivi CAPPA sulla tastiera. Compare a sinistra; riscrivi CAPPA per nasconderlo
+- Una dashboard per ogni auto: scegli auto, schermo e dashboard, poi premi Salva. Quando cambi auto cambia da sola
+- Funziona con gli schermi accesi tra i dispositivi di SimHub: volante, monitor, telefono e tablet
+- Con una dashboard nuova FFBeat chiude e riapre SimHub una volta, mai in pista
+- «Pulizia dopo gli aggiornamenti» toglie le dashboard di serie che SimHub rimette ogni volta. Scegli tu quali, e di ognuna resta una copia
 
 Usi FFBeat in SimHub e arrivi da una versione prima della 0.179? Premi «Aggiorna la schermata» nell'avviso giallo e conferma in SimHub.
 
