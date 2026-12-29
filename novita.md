@@ -1,8 +1,8 @@
-- Menu «SimHub» sempre visibile a sinistra: non serve più scrivere CAPPA. Le auto hanno foto e nome vero
-- SimHub si chiude e si riapre solo al primo salvataggio. Poi cambi dashboard dal vivo; si ripete solo con una dashboard o un monitor nuovi
-- I monitor del PC compaiono da soli, tranne quello del gioco. C'è anche la MagicDash 4, da aggiungere prima in SimHub
-- «Configurazione base» vale per le auto senza una scelta. «Nessun overlay» spegne il monitor con l'auto che vuoi
-- Nuovo HUD «Sonar»: un suono avvisa quando da dietro arriva un'auto di classe più veloce. Si accende dalla pagina «HUD»
+- Menu «SimHub»: niente più «Configurazione base». Le auto che non tocchi restano come in SimHub
+- «Nessun overlay» c'è per ogni schermo di ogni auto: il monitor si spegne, mentre volante, MagicDash, telefono e tablet restano neri
+- Per tornare alla scelta di SimHub tocca di nuovo la dashboard accesa, poi premi Salva
+- Al massimo 4 dashboard per riga, adattate alla finestra, e gli schermi sempre su una sola riga in alto
+- HUD più leggeri mentre guidi, anche quando il mouse ci passa sopra
 
 Usi FFBeat in SimHub e arrivi da una versione prima della 0.179? Premi «Aggiorna la schermata» nell'avviso giallo e conferma in SimHub.
 
