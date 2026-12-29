@@ -1,8 +1,8 @@
-- Nuovo menu «SimHub», nascosto: apri le Impostazioni di FFBeat e scrivi CAPPA sulla tastiera. Compare a sinistra; riscrivi CAPPA per nasconderlo
-- Una dashboard per ogni auto: scegli auto, schermo e dashboard, poi premi Salva. Quando cambi auto cambia da sola
-- Funziona con gli schermi accesi tra i dispositivi di SimHub: volante, monitor, telefono e tablet
-- Con una dashboard nuova FFBeat chiude e riapre SimHub una volta, mai in pista
-- «Pulizia dopo gli aggiornamenti» toglie le dashboard di serie che SimHub rimette ogni volta. Scegli tu quali, e di ognuna resta una copia
+- Menu «SimHub» sempre visibile a sinistra: non serve più scrivere CAPPA. Le auto hanno foto e nome vero
+- SimHub si chiude e si riapre solo al primo salvataggio. Poi cambi dashboard dal vivo; si ripete solo con una dashboard o un monitor nuovi
+- I monitor del PC compaiono da soli, tranne quello del gioco. C'è anche la MagicDash 4, da aggiungere prima in SimHub
+- «Configurazione base» vale per le auto senza una scelta. «Nessun overlay» spegne il monitor con l'auto che vuoi
+- Nuovo HUD «Sonar»: un suono avvisa quando da dietro arriva un'auto di classe più veloce. Si accende dalla pagina «HUD»
 
 Usi FFBeat in SimHub e arrivi da una versione prima della 0.179? Premi «Aggiorna la schermata» nell'avviso giallo e conferma in SimHub.
 
