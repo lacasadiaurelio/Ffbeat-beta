@@ -1,8 +1,8 @@
-- Menu «SimHub»: niente più «Configurazione base». Le auto che non tocchi restano come in SimHub
-- «Nessun overlay» c'è per ogni schermo di ogni auto: il monitor si spegne, mentre volante, MagicDash, telefono e tablet restano neri
-- Per tornare alla scelta di SimHub tocca di nuovo la dashboard accesa, poi premi Salva
-- Al massimo 4 dashboard per riga, adattate alla finestra, e gli schermi sempre su una sola riga in alto
-- HUD più leggeri mentre guidi, anche quando il mouse ci passa sopra
+- Nuovo HUD «DRS»: verde pieno quando l'ala è aperta, scritta verde quando puoi aprirla, gialla quando si apre fra poco
+- Nuovo HUD «Push to pass»: si accende mentre spinge e mostra i secondi che restano nel giro. Parte da 15, si cambia dall'ingranaggio
+- Il «Push to pass» funziona con le auto che spingono con un motore elettrico, come le BTCC ibride. Sulle altre scrive «assente»
+- I due HUD nuovi si accendono dalla pagina «HUD»
+- Dalla 0.200, menu «SimHub»: le auto che non tocchi restano come in SimHub, e «Nessun overlay» c'è per ogni schermo
 
 Usi FFBeat in SimHub e arrivi da una versione prima della 0.179? Premi «Aggiorna la schermata» nell'avviso giallo e conferma in SimHub.
 
