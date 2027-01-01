@@ -1,8 +1,7 @@
-- Cambio auto: il profilo che hai salvato per quell'auto e quella pista si carica sempre da solo, anche se la forza è molto diversa da quella di prima
-- Il multiplier si abbassa per primo, poi la forza della base sale a passi fino al valore salvato. Sempre con l'auto ferma ai box
-- Se la direzione del force feedback è opposta a quella in uso, il caricamento si ferma e ti avvisa
-- I valori caricati restano salvati anche nel profilo «rFactor2 FFBeat» di SimPro
-- La finestra di SimPro può mostrare ancora i numeri di prima: valgono quelli che vedi in FFBeat
+- HUD: cinque preset nei cerchietti numerati in alto a destra. Un clic e cambi disposizione, per esempio una per lo stint e una per la salita
+- Ogni preset ricorda quali HUD sono accesi, dove stanno, la misura, il lucchetto e le aggiunte scelte nell'ingranaggio. Si salva da solo
+- Il preset 1 è la disposizione che hai adesso. Uno mai usato parte uguale a quello in uso, poi lo cambi come vuoi
+- Nuovo HUD «Classifica hotstint»: i piloti della sessione in ordine di tempo, con il distacco dal primo e i giri della serie in corso
 
 Usi FFBeat in SimHub e arrivi da una versione prima della 0.179? Premi «Aggiorna la schermata» nell'avviso giallo e conferma in SimHub.
 
