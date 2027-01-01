@@ -1,7 +1,8 @@
-- HUD: cinque preset nei cerchietti numerati in alto a destra. Un clic e cambi disposizione, per esempio una per lo stint e una per la salita
-- Ogni preset ricorda quali HUD sono accesi, dove stanno, la misura, il lucchetto e le aggiunte scelte nell'ingranaggio. Si salva da solo
-- Il preset 1 è la disposizione che hai adesso. Uno mai usato parte uguale a quello in uso, poi lo cambi come vuoi
-- Nuovo HUD «Classifica hotstint»: i piloti della sessione in ordine di tempo, con il distacco dal primo e i giri della serie in corso
+- Condividi i tuoi HUD: «Esporta», accanto ai preset, salva in un file gli HUD accesi con posizione e grandezza, da mandare a un amico
+- «Importa» apre il file ricevuto, ti mostra la mappa dello schermo e lo mette nel preset che scegli. Gli altri preset non cambiano
+- Con la stessa risoluzione gli HUD tornano nello stesso punto, con un'altra si adattano al tuo schermo
+- Lo stesso file funziona anche in AKHUD, dalla versione 1.4
+- La scheda «Gara hotstint» ora si chiama «Classifica hotstint»
 
 Usi FFBeat in SimHub e arrivi da una versione prima della 0.179? Premi «Aggiorna la schermata» nell'avviso giallo e conferma in SimHub.
 
