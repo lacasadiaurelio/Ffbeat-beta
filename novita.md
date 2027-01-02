@@ -1,8 +1,8 @@
-- Nuovo HUD «Cronoscalata» per le prove in salita: conta i metri fino alla linea di partenza e ti fa fermare al punto giusto
-- Da fermo partono 30 secondi, poi 3, 2, 1 e verde. Chi parte prima vede «Falsa partenza»
-- Sulla linea diventa il cronometro della salita, con i tre settori e il tempo ufficiale di RF2 all'arrivo
-- Su una pista nuova impara da solo dov'è la linea al primo passaggio. Salita Monte Erice 1.9 è già pronta
-- Nell'ingranaggio scegli i secondi del conto e accendi «Salita migliore», con il distacco dal tuo miglior tempo
+- HUD «Cronoscalata»: se passi la linea prima del verde il cronometro parte lo stesso, insieme al tempo di RF2. Il messaggio «Arretra» non c'è più
+- Gli ultimi 5 secondi si vedono con cinque luci e si sentono: un bip a ogni numero, uno lungo al via
+- Il volume dei bip si regola nell'ingranaggio dell'HUD. A zero non suona
+- Se RF2 non fa partire il tempo, per 3 secondi compare «Tempo non rilevato»
+- Cos'è «Cronoscalata»: conta i metri fino alla linea di partenza, fa attendere 30 secondi, dà il via e poi mostra il tempo della salita con i tre settori
 
 Usi FFBeat in SimHub e arrivi da una versione prima della 0.179? Premi «Aggiorna la schermata» nell'avviso giallo e conferma in SimHub.
 
